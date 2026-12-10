@@ -344,57 +344,6 @@
     "pos": 1,
     "peso": 5.0
    }
-  ],
-  "FLAVIANE": [
-   {
-    "cod": "383",
-    "nome": "GABRIEL LOURENÇO",
-    "pts": 48015,
-    "pos": 22,
-    "peso": 633.35
-   },
-   {
-    "cod": "471",
-    "nome": "ANTONIO EDVALDO",
-    "pts": 16722,
-    "pos": 22,
-    "peso": 254.03
-   },
-   {
-    "cod": "657",
-    "nome": "YURI ENRIQUE",
-    "pts": 13036,
-    "pos": 6,
-    "peso": 162.92
-   },
-   {
-    "cod": "377",
-    "nome": "CELISMAR",
-    "pts": 11097,
-    "pos": 10,
-    "peso": 152.16
-   },
-   {
-    "cod": "797",
-    "nome": "GLEIBSON B.",
-    "pts": 4967,
-    "pos": 5,
-    "peso": 83.53999999999999
-   },
-   {
-    "cod": "810",
-    "nome": "LUCAS DA SILVA",
-    "pts": 4775,
-    "pos": 5,
-    "peso": 94.49
-   },
-   {
-    "cod": "12",
-    "nome": "FABIANO",
-    "pts": 510,
-    "pos": 1,
-    "peso": 10.0
-   }
   ]
  },
  "totais": [
