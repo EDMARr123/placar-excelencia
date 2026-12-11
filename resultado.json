@@ -3,7 +3,7 @@
  "gerado_pdf": "11/12/2026 07:27",
  "fechado": false,
  "meta_kg": 24200,
- "peso_total": 14291.039999999999,
+ "peso_total": 14305.039999999999,
  "meta_sup": {
   "LEANDRO": 4456,
   "RICHARD": 3856,
@@ -29,16 +29,16 @@
  "dias_pass": 10,
  "dias_mes": 26,
  "dias_rest": 16,
- "tendencia": 37156.704,
- "meta_dia": 619.3100000000001,
+ "tendencia": 37193.104,
+ "meta_dia": 618.4350000000001,
  "equipes": {
   "LEANDRO": [
    {
     "cod": "650",
     "nome": "ANDRE WILKER",
-    "pts": 74192,
-    "pos": 65,
-    "peso": 1084.03
+    "pts": 74902,
+    "pos": 66,
+    "peso": 1098.03
    },
    {
     "cod": "85",
@@ -356,9 +356,9 @@
   },
   {
    "sup": "LEANDRO",
-   "pts": 229561,
-   "pos": 144,
-   "peso": 2824.8199999999997,
+   "pts": 230271,
+   "pos": 145,
+   "peso": 2838.8199999999997,
    "n": 7
   },
   {
