@@ -1,9 +1,9 @@
 {
- "periodo": "01/12/2026 a 11/12/2026",
- "gerado_pdf": "11/12/2026 07:27",
+ "periodo": "01/12/2026 a 14/12/2026",
+ "gerado_pdf": "14/12/2026 07:55",
  "fechado": false,
  "meta_kg": 24200,
- "peso_total": 14305.039999999999,
+ "peso_total": 18183.71,
  "meta_sup": {
   "LEANDRO": 4456,
   "RICHARD": 3856,
@@ -26,26 +26,33 @@
    "RODRIGO"
   ]
  ],
- "dias_pass": 10,
+ "dias_pass": 12,
  "dias_mes": 26,
- "dias_rest": 16,
- "tendencia": 37193.104,
- "meta_dia": 618.4350000000001,
+ "dias_rest": 14,
+ "tendencia": 39398.03833333333,
+ "meta_dia": 429.73500000000007,
  "equipes": {
   "LEANDRO": [
    {
     "cod": "650",
     "nome": "ANDRE WILKER",
-    "pts": 74902,
-    "pos": 66,
-    "peso": 1098.03
+    "pts": 78192,
+    "pos": 70,
+    "peso": 1143.03
    },
    {
     "cod": "85",
     "nome": "CARLOS HENRIQUE",
-    "pts": 36530,
-    "pos": 14,
-    "peso": 383.65
+    "pts": 45478,
+    "pos": 17,
+    "peso": 482.40999999999997
+   },
+   {
+    "cod": "83",
+    "nome": "MARCOS SILVA",
+    "pts": 39930,
+    "pos": 26,
+    "peso": 484.29999999999995
    },
    {
     "cod": "15",
@@ -53,13 +60,6 @@
     "pts": 29553,
     "pos": 15,
     "peso": 318.65
-   },
-   {
-    "cod": "83",
-    "nome": "MARCOS SILVA",
-    "pts": 28430,
-    "pos": 24,
-    "peso": 357.4
    },
    {
     "cod": "649",
@@ -71,39 +71,46 @@
    {
     "cod": "192",
     "nome": "LUCAS LEAL",
-    "pts": 18371,
-    "pos": 6,
-    "peso": 183.61
+    "pts": 20621,
+    "pos": 7,
+    "peso": 205.61
    },
    {
     "cod": "81",
     "nome": "LOIOLA",
-    "pts": 15986,
+    "pts": 17986,
     "pos": 8,
-    "peso": 175.16
+    "peso": 195.16
    }
   ],
   "RICHARD": [
    {
     "cod": "473",
     "nome": "KAIKY DIAS",
-    "pts": 47224,
-    "pos": 21,
-    "peso": 592.27
+    "pts": 55186,
+    "pos": 23,
+    "peso": 670.89
    },
    {
     "cod": "679",
     "nome": "RAFAEL COSTA",
-    "pts": 37770,
-    "pos": 34,
-    "peso": 523.4000000000001
+    "pts": 47130,
+    "pos": 38,
+    "peso": 646.21
    },
    {
     "cod": "687",
     "nome": "EDREY MARTINS",
-    "pts": 35642,
+    "pts": 36642,
     "pos": 22,
-    "peso": 404.43
+    "peso": 424.43
+   },
+   {
+    "cod": "751",
+    "nome": "JULIO CESAR",
+    "pts": 29969,
+    "pos": 17,
+    "peso": 385.58
    },
    {
     "cod": "806",
@@ -113,41 +120,34 @@
     "peso": 361.0
    },
    {
-    "cod": "751",
-    "nome": "JULIO CESAR",
-    "pts": 24319,
-    "pos": 16,
-    "peso": 329.58
-   },
-   {
     "cod": "42",
     "nome": "PAULO RONAN",
-    "pts": 21770,
+    "pts": 27570,
     "pos": 12,
-    "peso": 305.39
+    "peso": 373.39
    },
    {
     "cod": "334",
     "nome": "JOAO GABRIEL",
-    "pts": 15912,
+    "pts": 20712,
     "pos": 8,
-    "peso": 191.44
+    "peso": 239.44
    }
   ],
   "RODRIGO": [
    {
     "cod": "347",
     "nome": "MATIAS",
-    "pts": 60935,
-    "pos": 30,
-    "peso": 793.7399999999999
+    "pts": 79305,
+    "pos": 34,
+    "peso": 1090.89
    },
    {
     "cod": "357",
     "nome": "LUCIANO",
-    "pts": 48236,
+    "pts": 50566,
     "pos": 34,
-    "peso": 707.38
+    "peso": 753.9799999999999
    },
    {
     "cod": "47",
@@ -157,18 +157,18 @@
     "peso": 534.15
    },
    {
-    "cod": "807",
-    "nome": "EDGARD",
-    "pts": 4590,
-    "pos": 5,
-    "peso": 70.0
-   },
-   {
     "cod": "832",
     "nome": "LUCAS R.",
-    "pts": 3526,
+    "pts": 5520,
     "pos": 4,
-    "peso": 50.2
+    "peso": 70.14
+   },
+   {
+    "cod": "807",
+    "nome": "EDGARD",
+    "pts": 5100,
+    "pos": 6,
+    "peso": 80.0
    },
    {
     "cod": "561",
@@ -189,118 +189,118 @@
    {
     "cod": "738",
     "nome": "MARCEL HENRIQUE",
-    "pts": 88571,
-    "pos": 41,
-    "peso": 1030.54
-   },
-   {
-    "cod": "439",
-    "nome": "GUILHERME AUGUSTO",
-    "pts": 82669,
-    "pos": 36,
-    "peso": 949.0699999999999
-   },
-   {
-    "cod": "622",
-    "nome": "HAMBER",
-    "pts": 36468,
-    "pos": 18,
-    "peso": 487.31
-   },
-   {
-    "cod": "45",
-    "nome": "TIAGO",
-    "pts": 31660,
-    "pos": 16,
-    "peso": 402.72
+    "pts": 134847,
+    "pos": 48,
+    "peso": 1521.2099999999998
    },
    {
     "cod": "428",
     "nome": "TAUA F.",
-    "pts": 21348,
-    "pos": 10,
-    "peso": 225.23000000000002
+    "pts": 116772,
+    "pos": 13,
+    "peso": 1177.96
    },
    {
-    "cod": "164",
-    "nome": "JOAO VITOR",
-    "pts": 16405,
-    "pos": 14,
-    "peso": 225.03
+    "cod": "439",
+    "nome": "GUILHERME AUGUSTO",
+    "pts": 111960,
+    "pos": 45,
+    "peso": 1275.1200000000001
+   },
+   {
+    "cod": "622",
+    "nome": "HAMBER",
+    "pts": 50864,
+    "pos": 21,
+    "peso": 663.9099999999999
+   },
+   {
+    "cod": "45",
+    "nome": "TIAGO",
+    "pts": 34781,
+    "pos": 16,
+    "peso": 465.14000000000004
    },
    {
     "cod": "722",
     "nome": "LUIZ GUSTAVO",
-    "pts": 12793,
-    "pos": 12,
-    "peso": 186.86
+    "pts": 20181,
+    "pos": 13,
+    "peso": 274.42
+   },
+   {
+    "cod": "164",
+    "nome": "JOAO VITOR",
+    "pts": 19685,
+    "pos": 18,
+    "peso": 267.03000000000003
    }
   ],
   "FLAVIANE": [
    {
     "cod": "383",
     "nome": "GABRIEL LOURENÇO",
-    "pts": 55724,
-    "pos": 25,
-    "peso": 766.94
+    "pts": 57860,
+    "pos": 26,
+    "peso": 787.8000000000001
    },
    {
     "cod": "657",
     "nome": "YURI ENRIQUE",
-    "pts": 22354,
+    "pts": 30866,
     "pos": 9,
-    "peso": 287.9
+    "peso": 399.04
    },
    {
     "cod": "471",
     "nome": "ANTONIO EDVALDO",
-    "pts": 22312,
-    "pos": 27,
-    "peso": 340.03
+    "pts": 27616,
+    "pos": 31,
+    "peso": 424.53
    },
    {
     "cod": "377",
     "nome": "CELISMAR",
-    "pts": 11357,
+    "pts": 13156,
     "pos": 11,
-    "peso": 157.16
+    "peso": 175.15
    },
    {
     "cod": "810",
     "nome": "LUCAS DA SILVA",
-    "pts": 9044,
-    "pos": 7,
-    "peso": 179.49
+    "pts": 12300,
+    "pos": 9,
+    "peso": 223.41
    },
    {
     "cod": "797",
     "nome": "GLEIBSON B.",
-    "pts": 5737,
-    "pos": 7,
-    "peso": 98.53999999999999
+    "pts": 6747,
+    "pos": 8,
+    "peso": 118.53999999999999
    },
    {
     "cod": "12",
     "nome": "FABIANO",
-    "pts": 510,
-    "pos": 1,
-    "peso": 10.0
+    "pts": 4662,
+    "pos": 4,
+    "peso": 52.92
    }
   ],
   "LUCAS": [
    {
     "cod": "698",
     "nome": "FERNANDO O.",
-    "pts": 34704,
-    "pos": 26,
-    "peso": 497.49
+    "pts": 50738,
+    "pos": 31,
+    "peso": 694.55
    },
    {
     "cod": "467",
     "nome": "IGOR SA",
-    "pts": 17057,
-    "pos": 11,
-    "peso": 248.75
+    "pts": 21234,
+    "pos": 13,
+    "peso": 331.89000000000004
    },
    {
     "cod": "398",
@@ -312,9 +312,9 @@
    {
     "cod": "644",
     "nome": "ALBERTO SANTOS",
-    "pts": 10420,
-    "pos": 7,
-    "peso": 207.01
+    "pts": 11827,
+    "pos": 9,
+    "peso": 234.74
    },
    {
     "cod": "830",
@@ -333,9 +333,9 @@
    {
     "cod": "823",
     "nome": "VICCTOR EMANUEL",
-    "pts": 760,
-    "pos": 1,
-    "peso": 15.0
+    "pts": 1380,
+    "pos": 5,
+    "peso": 26.6
    },
    {
     "cod": "723",
@@ -349,44 +349,44 @@
  "totais": [
   {
    "sup": "IDEGLAN",
-   "pts": 289914,
-   "pos": 147,
-   "peso": 3506.7599999999998,
+   "pts": 489090,
+   "pos": 174,
+   "peso": 5644.79,
    "n": 7
   },
   {
    "sup": "LEANDRO",
-   "pts": 230271,
-   "pos": 145,
-   "peso": 2838.8199999999997,
+   "pts": 258259,
+   "pos": 155,
+   "peso": 3151.48,
    "n": 7
   },
   {
    "sup": "RICHARD",
-   "pts": 212407,
-   "pos": 123,
-   "peso": 2707.51,
+   "pts": 246979,
+   "pos": 130,
+   "peso": 3100.94,
    "n": 7
   },
   {
    "sup": "RODRIGO",
-   "pts": 165596,
-   "pos": 102,
-   "peso": 2202.89,
+   "pts": 188800,
+   "pos": 107,
+   "peso": 2576.58,
    "n": 7
   },
   {
    "sup": "FLAVIANE",
-   "pts": 127038,
-   "pos": 87,
-   "peso": 1840.06,
+   "pts": 153207,
+   "pos": 98,
+   "peso": 2181.39,
    "n": 7
   },
   {
    "sup": "LUCAS",
-   "pts": 80189,
-   "pos": 58,
-   "peso": 1209.0,
+   "pts": 102427,
+   "pos": 71,
+   "peso": 1528.53,
    "n": 8
   }
  ]
